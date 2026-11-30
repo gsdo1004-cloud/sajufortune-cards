@@ -13715,6 +13715,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 306.9,
+     "views": 87,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-18T00:04:58+0000",
@@ -13833,6 +13843,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 282.3,
+     "views": 152,
+     "likes": 2,
+     "replies": 2,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-19T00:40:41+0000",
@@ -13941,6 +13961,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 262.4,
+     "views": 218,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-19T20:31:27+0000",
@@ -14039,6 +14069,16 @@
      "reposts": 1,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 238.8,
+     "views": 367,
+     "likes": 14,
+     "replies": 1,
+     "reposts": 1,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-20T20:07:31+0000",
@@ -14127,6 +14167,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 215.8,
+     "views": 79,
+     "likes": 2,
+     "replies": 1,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-21T19:09:55+0000",
@@ -14185,6 +14235,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 140.6,
+     "views": 94,
+     "likes": 2,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-24T22:21:36+0000",
@@ -14223,6 +14283,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 93.5,
+     "views": 341,
+     "likes": 20,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-26T21:27:29+0000",
@@ -14251,6 +14321,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 69.8,
+     "views": 47,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-27T21:10:17+0000",
@@ -14269,10 +14349,38 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 47.0,
+     "views": 215,
+     "likes": 2,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-28T19:57:14+0000",
    "permalink": "https://www.threads.com/@gsdo10042026/post/DgTDru8I-q6"
+  },
+  "18189679666423770": {
+   "channel": "carousel",
+   "head": "",
+   "snapshots": [
+    {
+     "t": "2026-11-30T18:58:02Z",
+     "age_h": 22.5,
+     "views": 595,
+     "likes": 36,
+     "replies": 0,
+     "reposts": 1,
+     "quotes": 0,
+     "shares": 0
+    }
+   ],
+   "timestamp": "2026-11-29T20:26:50+0000",
+   "permalink": "https://www.threads.com/@gsdo10042026/post/DgVr3milNMy"
   }
  }
 }
