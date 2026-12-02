@@ -1,0 +1,38 @@
+{
+  "schema": "social-flux-backgrounds-v1",
+  "date": "2026-12-03",
+  "mode": "FLUX_LOCAL_THEN_INCLUDED_API",
+  "paid_api_calls": 0,
+  "files": [
+    {
+      "name": "01_표지.jpg",
+      "sha256": "1c227cd99d093224d53464f665c314c9f18b6ce7502217ba900f0f094f552705",
+      "provider": "flux2_klein_local"
+    },
+    {
+      "name": "02_띠별A.jpg",
+      "sha256": "b876d7616075a1e1277bac09376962b65fa20f70140e6b3edbdeaffdf0ba9b6d",
+      "provider": "flux2_klein_local"
+    },
+    {
+      "name": "03_띠별B.jpg",
+      "sha256": "0ea49e9aec6d0bbe1b1459184cc311148f61432829c72658b048ed0614bafb4a",
+      "provider": "flux2_klein_local"
+    },
+    {
+      "name": "04_띠별C.jpg",
+      "sha256": "d2ff293bafe1014d8cd238dbb5955e92bd2eefe90750d528321834e04969928a",
+      "provider": "flux2_klein_local"
+    },
+    {
+      "name": "05_띠별D.jpg",
+      "sha256": "aa57f5e0896df17b59a3c8eb22794ecf1d5293d8d2cb5dd489eda60c8b0e90d9",
+      "provider": "flux2_klein_local"
+    },
+    {
+      "name": "06_12띠요약.jpg",
+      "sha256": "d8b6d2cee5187053d721ea276a78c8ded1c361f021f2935adf817a1f6b791e03",
+      "provider": "flux2_klein_local"
+    }
+  ]
+}
