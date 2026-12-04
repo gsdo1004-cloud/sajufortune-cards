@@ -1,0 +1,11 @@
+{
+  "status": "PUBLISHING",
+  "publish_key": "ny2027-049-month-01:youtube:운명과학TV",
+  "content_id": "ny2027-049-month-01",
+  "platform": "youtube",
+  "account": "운명과학TV",
+  "source_sha256": "a2e861f11cc0a5eb27c02cccebfe37805be86df32a037b4113a3d5d78d927aed",
+  "output_sha256": "a3947695de8585eb7e7f8035a1ebe9e0d5e4f8d642757adb56a6638f7e1f70a2",
+  "owner_token": "4bba9088354d4c80a6afaf078309d979",
+  "started_at": "2026-12-04T02:53:02+00:00"
+}
