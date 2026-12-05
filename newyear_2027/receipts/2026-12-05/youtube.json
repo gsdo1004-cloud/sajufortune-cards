@@ -1,5 +1,5 @@
 {
-  "status": "PUBLISHING",
+  "status": "PUBLISHED",
   "publish_key": "ny2027-050-month-02:youtube:운명과학TV",
   "content_id": "ny2027-050-month-02",
   "platform": "youtube",
@@ -7,5 +7,9 @@
   "source_sha256": "c411446402c1723be1c0b58fd49659ef60eb4a1e30c600e664a18464a10ef30f",
   "output_sha256": "84d27ec22a20820b8eb6381d0db61d853b96ba21acc0fd505f71389243f6ab52",
   "owner_token": "28d864ba351d457e8c17bb590779237c",
-  "started_at": "2026-12-05T02:19:59+00:00"
+  "started_at": "2026-12-05T02:19:59+00:00",
+  "publish_at": "2026-12-05T15:30:00+09:00",
+  "private_canary": false,
+  "remote_id": "3o_tirYh2ig",
+  "finished_at": "2026-12-05T02:20:20+00:00"
 }
