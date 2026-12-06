@@ -14284,7 +14284,8 @@
     }
    ],
    "timestamp": "2026-11-21T19:09:55+0000",
-   "permalink": "https://www.threads.com/@gsdo10042026/post/DgA8tH7oDXm"
+   "permalink": "https://www.threads.com/@gsdo10042026/post/DgA8tH7oDXm",
+   "closed": true
   },
   "18404308771207605": {
    "channel": "carousel",
@@ -14389,6 +14390,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 281.2,
+     "views": 96,
+     "likes": 2,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-24T22:21:36+0000",
@@ -14477,6 +14488,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 234.1,
+     "views": 344,
+     "likes": 20,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-26T21:27:29+0000",
@@ -14555,6 +14576,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 210.4,
+     "views": 50,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-27T21:10:17+0000",
@@ -14623,6 +14654,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 187.6,
+     "views": 220,
+     "likes": 2,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-28T19:57:14+0000",
@@ -14681,6 +14722,16 @@
      "reposts": 1,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 163.1,
+     "views": 609,
+     "likes": 36,
+     "replies": 0,
+     "reposts": 1,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-11-29T20:26:50+0000",
@@ -14729,6 +14780,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 133.7,
+     "views": 345,
+     "likes": 16,
+     "replies": 1,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-12-01T01:53:09+0000",
@@ -14767,6 +14828,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 100.8,
+     "views": 32,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-12-02T10:46:32+0000",
@@ -14795,6 +14866,16 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 72.5,
+     "views": 261,
+     "likes": 7,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-12-03T15:01:14+0000",
@@ -14813,10 +14894,38 @@
      "reposts": 0,
      "quotes": 0,
      "shares": 0
+    },
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 42.8,
+     "views": 189,
+     "likes": 13,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
     }
    ],
    "timestamp": "2026-12-04T20:44:31+0000",
    "permalink": "https://www.threads.com/@gsdo10042026/post/Dgil3fioFLz"
+  },
+  "18444749455196249": {
+   "channel": "carousel",
+   "head": "",
+   "snapshots": [
+    {
+     "t": "2026-12-06T15:32:39Z",
+     "age_h": 19.2,
+     "views": 226,
+     "likes": 14,
+     "replies": 1,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   ],
+   "timestamp": "2026-12-05T20:23:22+0000",
+   "permalink": "https://www.threads.com/@gsdo10042026/post/DglIPdAkddh"
   }
  }
 }
