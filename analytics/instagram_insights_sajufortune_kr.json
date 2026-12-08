@@ -1,9 +1,26 @@
 {
-  "collected_at": "2026-12-08T00:48:14+00:00",
+  "collected_at": "2026-12-08T22:27:23+00:00",
   "account_key": "sajufortune.kr",
   "expected_username": "sajufortune.kr",
   "count": 30,
   "media": [
+    {
+      "id": "18106684475384094",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-08T22:26:59+0000",
+      "permalink": "https://www.instagram.com/reel/DgtEqmqqRK4/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_head": "오늘 내 띠의 흐름, 끝까지 확인해 보세요 🔮 2026년 12월 9일 수요일 오늘의 띠별 운세 🔮 영상은 12띠의 공통 흐름입니다. 내 생년월일 기준 오늘운세는 프로필 첫 링크에서 무료로 확인하세요.  #오늘의운세 ",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      }
+    },
     {
       "id": "17881969980565943",
       "media_type": "VIDEO",
@@ -14,8 +31,8 @@
       "comments_count": 0,
       "caption_head": "오늘 내 띠의 흐름, 끝까지 확인해 보세요 🔮 2026년 12월 7일 월요일 오늘의 띠별 운세 🔮 영상은 12띠의 공통 흐름입니다. 내 생년월일 기준 오늘운세는 프로필 첫 링크에서 무료로 확인하세요.  #오늘의운세 ",
       "metrics": {
-        "views": 129,
-        "reach": 114,
+        "views": 130,
+        "reach": 115,
         "saved": 0,
         "shares": 0,
         "total_interactions": 4
@@ -495,23 +512,6 @@
         "saved": 0,
         "shares": 1,
         "total_interactions": 6
-      }
-    },
-    {
-      "id": "17896895805681930",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "timestamp": "2026-10-28T17:12:56+0000",
-      "permalink": "https://www.instagram.com/reel/DfC8LQkiYAx/",
-      "like_count": 3,
-      "comments_count": 0,
-      "caption_head": "재물·인연 흐름이 달라지는 띠, 내 띠도 있을까요? 🍀 2026년 10월 29일 목요일 오늘의 띠별 운세 🔮 영상은 12띠의 공통 흐름입니다. 내 생년월일 기준 오늘운세는 프로필 첫 링크에서 무료로 확인하세요.  #",
-      "metrics": {
-        "views": 43,
-        "reach": 34,
-        "saved": 0,
-        "shares": 0,
-        "total_interactions": 3
       }
     }
   ]
