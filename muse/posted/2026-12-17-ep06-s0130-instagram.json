@@ -2,8 +2,9 @@
   "id": "2026-12-17-ep06-s0130-instagram",
   "platform": "instagram",
   "media_type": "reel",
-  "posted_at": "2026-12-17T08:16:36.828980+09:00",
-  "status": "failed",
-  "permalink": "",
-  "error": "HTTP Error 400: Bad Request"
+  "posted_at": "2026-12-17T08:22:47.743334+09:00",
+  "status": "posted",
+  "permalink": "https://www.instagram.com/reel/DhBxjU8i25B/",
+  "error": "",
+  "media_id": "18001723254048672"
 }
