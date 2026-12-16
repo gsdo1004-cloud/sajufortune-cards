@@ -1,0 +1,161 @@
+name: muse-sns
+
+on:
+  schedule:
+    # 07:30 KST (Instagram) and 16:40 KST (Threads)
+    - cron: "30 22 * * *"
+    - cron: "40 7 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true면 게시하지 않고 대상만 출력"
+        required: true
+        default: "true"
+        type: choice
+        options: ["true", "false"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: muse-sns
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post approved queue items
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.parse, urllib.request
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          KST = timezone(timedelta(hours=9))
+          now = datetime.now(KST)
+          dry = os.environ.get("DRY_RUN", "true") == "true"
+          schedule = os.environ.get("EVENT_SCHEDULE", "")
+          slot_platform = {"30 22 * * *": "instagram", "40 7 * * *": "threads"}.get(schedule)
+          root = Path("muse")
+          queue_dir, posted_dir = root / "queue", root / "posted"
+          posted_dir.mkdir(parents=True, exist_ok=True)
+          raw_base = "https://raw.githubusercontent.com/gsdo1004-cloud/sajufortune-cards/main/muse/"
+
+          def call(method, url, data=None):
+              body = urllib.parse.urlencode(data).encode() if data else None
+              req = urllib.request.Request(url, data=body, method=method)
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  return json.loads(r.read().decode())
+
+          def wait_container(base, cid, token):
+              for _ in range(30):
+                  q = urllib.parse.urlencode({"fields": "status_code,status", "access_token": token})
+                  st = call("GET", f"{base}/{cid}?{q}")
+                  code = st.get("status_code") or st.get("status")
+                  if code in ("FINISHED", "PUBLISHED"):
+                      return
+                  if code in ("ERROR", "EXPIRED"):
+                      raise RuntimeError(f"container {code}: {st}")
+                  time.sleep(10)
+              raise RuntimeError("container timeout")
+
+          def post_instagram(item):
+              token, uid = os.environ["INSTAGRAM_ACCESS_TOKEN"], os.environ["INSTAGRAM_USER_ID"]
+              base = "https://graph.facebook.com/v21.0"
+              data = {"caption": item["text"], "access_token": token}
+              if item.get("media_type") == "reel":
+                  data.update({"media_type": "REELS", "video_url": raw_base + item["media"], "share_to_feed": "true"})
+              elif item.get("media"):
+                  data["image_url"] = raw_base + item["media"]
+              else:
+                  raise RuntimeError("instagram item needs media")
+              cid = call("POST", f"{base}/{uid}/media", data)["id"]
+              wait_container(base, cid, token)
+              mid = call("POST", f"{base}/{uid}/media_publish", {"creation_id": cid, "access_token": token})["id"]
+              q = urllib.parse.urlencode({"fields": "permalink", "access_token": token})
+              return mid, call("GET", f"{base}/{mid}?{q}").get("permalink", "")
+
+          def post_threads(item):
+              token, uid = os.environ["THREADS_ACCESS_TOKEN"], os.environ["THREADS_USER_ID"]
+              base = "https://graph.threads.net/v1.0"
+              data = {"text": item["text"], "access_token": token}
+              if item.get("media_type") == "reel":
+                  data.update({"media_type": "VIDEO", "video_url": raw_base + item["media"]})
+              elif item.get("media"):
+                  data.update({"media_type": "IMAGE", "image_url": raw_base + item["media"]})
+              else:
+                  data["media_type"] = "TEXT"
+              cid = call("POST", f"{base}/{uid}/threads", data)["id"]
+              if data["media_type"] != "TEXT":
+                  wait_container(base, cid, token)
+              mid = call("POST", f"{base}/{uid}/threads_publish", {"creation_id": cid, "access_token": token})["id"]
+              q = urllib.parse.urlencode({"fields": "permalink", "access_token": token})
+              return mid, call("GET", f"{base}/{mid}?{q}").get("permalink", "")
+
+          today_posted = []
+          for f in posted_dir.glob("*.json"):
+              try:
+                  r = json.loads(f.read_text())
+                  if r.get("posted_at", "").startswith(now.strftime("%Y-%m-%d")) and r.get("status") == "posted":
+                      today_posted.append(r)
+              except Exception:
+                  pass
+          reels_today = sum(1 for r in today_posted if r.get("media_type") == "reel")
+          changed = False
+          for f in sorted(queue_dir.glob("*.json")) if queue_dir.exists() else []:
+              item = json.loads(f.read_text())
+              if item.get("status") != "queued" or item.get("approved") is not True:
+                  continue
+              if slot_platform and item.get("platform") != slot_platform:
+                  continue
+              when = datetime.fromisoformat(item["scheduled_at"])
+              if when.tzinfo is None:
+                  when = when.replace(tzinfo=KST)
+              if when > now or when.date() != now.date():
+                  continue
+              if len(today_posted) >= 3:
+                  print("daily muse limit 3 reached, stop"); break
+              if item.get("media_type") == "reel" and reels_today >= 1:
+                  print("daily reel limit 1 reached, skip", item.get("id")); continue
+              print("target", item.get("id"), item.get("platform"), item.get("media_type", "post"), "dry" if dry else "live")
+              if dry:
+                  continue
+              result = {"id": item["id"], "platform": item["platform"], "media_type": item.get("media_type", "post"),
+                        "posted_at": now.isoformat(), "status": "failed", "permalink": "", "error": ""}
+              try:
+                  mid, link = (post_instagram if item["platform"] == "instagram" else post_threads)(item)
+                  result.update({"status": "posted", "media_id": mid, "permalink": link})
+                  item["status"] = "posted"
+                  today_posted.append(result)
+                  if item.get("media_type") == "reel":
+                      reels_today += 1
+              except Exception as e:
+                  result["error"] = str(e)[:500]
+                  item["status"] = "failed"
+              (posted_dir / f"{item['id']}.json").write_text(json.dumps(result, ensure_ascii=False, indent=2))
+              f.write_text(json.dumps(item, ensure_ascii=False, indent=2))
+              changed = True
+              print(result["status"], item["id"], result.get("permalink") or result.get("error"))
+          Path("/tmp/muse_sns_changed").write_text("1" if changed else "0")
+          PY
+      - name: Commit results
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run == 'false' }}
+        run: |
+          if [ "$(cat /tmp/muse_sns_changed 2>/dev/null)" = "1" ]; then
+            git config user.name "muse-sns"
+            git config user.email "muse-sns@users.noreply.github.com"
+            git add muse/queue muse/posted
+            git commit -m "muse-sns: record posting results"
+            git push
+          else
+            echo "no changes"
+          fi
