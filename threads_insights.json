@@ -15217,7 +15217,8 @@
     }
    ],
    "timestamp": "2026-12-02T10:46:32+0000",
-   "permalink": "https://www.threads.com/@gsdo10042026/post/DgcX1__G2YM"
+   "permalink": "https://www.threads.com/@gsdo10042026/post/DgcX1__G2YM",
+   "closed": true
   },
   "18378834481210388": {
    "channel": "carousel",
@@ -16094,6 +16095,24 @@
    ],
    "timestamp": "2026-12-15T10:00:49+0000",
    "permalink": "https://www.threads.com/@gsdo10042026/post/Dg9w8jXls7J"
+  },
+  "18134761210696495": {
+   "channel": "carousel",
+   "head": "",
+   "snapshots": [
+    {
+     "t": "2026-12-16T17:03:47Z",
+     "age_h": 11.2,
+     "views": 74,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   ],
+   "timestamp": "2026-12-16T05:54:02+0000",
+   "permalink": "https://www.threads.com/@gsdo10042026/post/Dg_5f45EXmc"
   }
  }
 }
