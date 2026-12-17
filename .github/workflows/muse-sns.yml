@@ -59,9 +59,9 @@ jobs:
               except urllib.error.HTTPError as e:
                   raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:400]}")
 
-          def wait_container(base, cid, token):
+          def wait_container(base, cid, token, fields="status_code,status"):
               for _ in range(30):
-                  q = urllib.parse.urlencode({"fields": "status_code,status", "access_token": token})
+                  q = urllib.parse.urlencode({"fields": fields, "access_token": token})
                   st = call("GET", f"{base}/{cid}?{q}")
                   code = st.get("status_code") or st.get("status")
                   if code in ("FINISHED", "PUBLISHED"):
@@ -99,7 +99,7 @@ jobs:
                   data["media_type"] = "TEXT"
               cid = call("POST", f"{base}/{uid}/threads", data)["id"]
               if data["media_type"] != "TEXT":
-                  wait_container(base, cid, token)
+                  wait_container(base, cid, token, fields="status")
               mid = call("POST", f"{base}/{uid}/threads_publish", {"creation_id": cid, "access_token": token})["id"]
               q = urllib.parse.urlencode({"fields": "permalink", "access_token": token})
               return mid, call("GET", f"{base}/{mid}?{q}").get("permalink", "")
