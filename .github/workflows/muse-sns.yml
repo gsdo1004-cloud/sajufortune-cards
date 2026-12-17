@@ -112,7 +112,10 @@ jobs:
                       today_posted.append(r)
               except Exception:
                   pass
-          reels_today = sum(1 for r in today_posted if r.get("media_type") == "reel")
+          reels_today = {}
+          for r in today_posted:
+              if r.get("media_type") == "reel":
+                  reels_today[r.get("platform")] = reels_today.get(r.get("platform"), 0) + 1
           changed = False
           for f in sorted(queue_dir.glob("*.json")) if queue_dir.exists() else []:
               item = json.loads(f.read_text())
@@ -127,7 +130,7 @@ jobs:
                   continue
               if len(today_posted) >= 3:
                   print("daily muse limit 3 reached, stop"); break
-              if item.get("media_type") == "reel" and reels_today >= 1:
+              if item.get("media_type") == "reel" and reels_today.get(item.get("platform"), 0) >= 1:
                   print("daily reel limit 1 reached, skip", item.get("id")); continue
               print("target", item.get("id"), item.get("platform"), item.get("media_type", "post"), "dry" if dry else "live")
               if dry:
@@ -140,7 +143,7 @@ jobs:
                   item["status"] = "posted"
                   today_posted.append(result)
                   if item.get("media_type") == "reel":
-                      reels_today += 1
+                      reels_today[item.get("platform")] = reels_today.get(item.get("platform"), 0) + 1
               except Exception as e:
                   result["error"] = str(e)[:500]
                   item["status"] = "failed"
