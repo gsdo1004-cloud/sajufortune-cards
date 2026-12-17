@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-17-ep06-s0130-threads",
+  "platform": "threads",
+  "media_type": "reel",
+  "posted_at": "2026-12-17T17:40:50.945586+09:00",
+  "status": "failed",
+  "permalink": "",
+  "error": "HTTP 400: {\"error\":{\"message\":\"Tried accessing nonexisting field (status_code)\",\"code\":100,\"type\":\"THApiException\",\"fbtrace_id\":\"AMpNu8py_qEzCHon_O3Fout\"}}"
+}
