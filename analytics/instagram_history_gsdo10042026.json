@@ -1,6 +1,6 @@
 {
   "account_key": "gsdo10042026",
-  "updated_at": "2026-12-20T12:54:37+00:00",
+  "updated_at": "2026-12-21T15:40:53+00:00",
   "media": {
     "18005869466791992": {
       "timestamp": "2026-10-16T11:32:55+0000",
@@ -9241,12 +9241,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 3,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 3,
@@ -9332,6 +9326,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 3,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 3,
           "comments_count": 0
@@ -9344,12 +9344,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 2,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 2,
@@ -9435,6 +9429,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
@@ -9447,12 +9447,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 2,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 2,
@@ -9538,6 +9532,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
@@ -9550,12 +9550,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 3,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 3,
@@ -9641,6 +9635,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 3,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 3,
           "comments_count": 0
@@ -9653,12 +9653,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 34,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 34,
@@ -9744,6 +9738,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 34,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 34,
           "comments_count": 0
@@ -9756,12 +9756,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 7,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 7,
@@ -9847,6 +9841,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 7,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 7,
           "comments_count": 0
@@ -9859,12 +9859,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 3,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 3,
@@ -9950,6 +9944,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 3,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 3,
           "comments_count": 0
@@ -9962,12 +9962,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 7,
-          "comments_count": 8
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 7,
@@ -10053,6 +10047,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 7,
+          "comments_count": 8
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 7,
           "comments_count": 8
@@ -10065,12 +10065,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 5,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 5,
@@ -10156,6 +10150,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 5,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 5,
           "comments_count": 0
@@ -10168,12 +10168,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 1,
@@ -10259,6 +10253,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -10271,12 +10271,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 2,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 2,
@@ -10362,6 +10356,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
@@ -10374,12 +10374,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 3,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 3,
@@ -10465,6 +10459,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 3,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 3,
           "comments_count": 0
@@ -10477,12 +10477,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 10,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 10,
@@ -10568,6 +10562,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 10,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 10,
           "comments_count": 0
@@ -10580,12 +10580,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 2,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 2,
@@ -10671,6 +10665,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
@@ -10683,12 +10683,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 3,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 3,
@@ -10774,6 +10768,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 3,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 3,
           "comments_count": 0
@@ -10786,12 +10786,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-13T21:52:00+00:00",
-          "metrics": {},
-          "like_count": 5,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-13T22:20:24+00:00",
           "metrics": {},
           "like_count": 5,
@@ -10877,6 +10871,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 5,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 5,
           "comments_count": 0
@@ -10971,6 +10971,12 @@
           "metrics": {},
           "like_count": 5,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
+          "metrics": {},
+          "like_count": 5,
+          "comments_count": 0
         }
       ]
     },
@@ -11059,6 +11065,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -11153,6 +11165,12 @@
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
         }
       ]
     },
@@ -11241,6 +11259,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 0,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 0,
           "comments_count": 0
@@ -11335,6 +11359,12 @@
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
         }
       ]
     },
@@ -11423,6 +11453,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 0,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 0,
           "comments_count": 0
@@ -11517,6 +11553,12 @@
           "metrics": {},
           "like_count": 25,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
+          "metrics": {},
+          "like_count": 25,
+          "comments_count": 0
         }
       ]
     },
@@ -11608,6 +11650,12 @@
           "metrics": {},
           "like_count": 16,
           "comments_count": 1
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
+          "metrics": {},
+          "like_count": 16,
+          "comments_count": 1
         }
       ]
     },
@@ -11663,6 +11711,12 @@
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
         }
       ]
     },
@@ -11691,6 +11745,12 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 0,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 0,
           "comments_count": 0
@@ -11725,6 +11785,12 @@
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
         }
       ]
     },
@@ -11756,6 +11822,12 @@
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
         }
       ]
     },
@@ -11772,6 +11844,25 @@
         },
         {
           "collected_at": "2026-12-20T12:54:37+00:00",
+          "metrics": {},
+          "like_count": 0,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        }
+      ]
+    },
+    "18140316085659388": {
+      "timestamp": "2026-12-20T23:10:27+0000",
+      "permalink": "https://www.instagram.com/reel/DhMDPZbNNG7/",
+      "media_product_type": "REELS",
+      "samples": [
+        {
+          "collected_at": "2026-12-21T15:40:53+00:00",
           "metrics": {},
           "like_count": 0,
           "comments_count": 0
