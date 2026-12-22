@@ -1,0 +1,15 @@
+{
+  "schema": "threads-static-carousel-v1",
+  "date": "2026-12-23",
+  "mode": "static_jpeg",
+  "source": "existing_approved_static_backgrounds",
+  "generative_calls": 0,
+  "sha256": {
+    "card_01.jpg": "e4933cc296b35f7d4b40ee8b1f4845e2156b640412466dfde4c07cd0790f2473",
+    "card_02.jpg": "32961c6e2db3200a106a8cc887222a3ea4f15c7b927731ca2b218db27a4fba04",
+    "card_03.jpg": "13034d25f44829bfb6f4b658a8c2dd7c915a89076a426278f68971d4f695a15c",
+    "card_04.jpg": "089c7aa7e77ae89caae72de6c7e97757bec31d12bc03cf8c5d2583865f743079",
+    "card_05.jpg": "26151f085361c13742026a23c9fc91ceee04bc7ddc70b06407222339d78e0b16",
+    "card_06.jpg": "1424a525994fb15073d54d6dd0c1ad97abb805959bb0ea7fe850c3598b4a7626"
+  }
+}
