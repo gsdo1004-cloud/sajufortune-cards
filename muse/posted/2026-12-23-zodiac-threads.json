@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-23-zodiac-threads",
+  "platform": "threads",
+  "media_type": "post",
+  "posted_at": "2026-12-23T18:49:51.133629+09:00",
+  "status": "failed",
+  "permalink": "",
+  "error": "HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 18070898417632789 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"Ae15yAu9kYcsseLpZcCtgB6\"}}"
+}
