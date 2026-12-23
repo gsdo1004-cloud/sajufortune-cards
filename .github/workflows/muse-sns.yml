@@ -77,7 +77,14 @@ jobs:
               token, uid = os.environ["INSTAGRAM_ACCESS_TOKEN"], os.environ["INSTAGRAM_USER_ID"]
               base = "https://graph.facebook.com/v21.0"
               data = {"caption": item["text"], "access_token": token}
-              if item.get("media_type") == "reel":
+              if item.get("media_type") == "carousel":
+                  children = []
+                  for m in item["media"]:
+                      ch = call("POST", f"{base}/{uid}/media", {"image_url": raw_base + m, "is_carousel_item": "true", "access_token": token})["id"]
+                      wait_container(base, ch, token)
+                      children.append(ch)
+                  data.update({"media_type": "CAROUSEL", "children": ",".join(children)})
+              elif item.get("media_type") == "reel":
                   data.update({"media_type": "REELS", "video_url": raw_base + item["media"], "share_to_feed": "true"})
               elif item.get("media"):
                   data["image_url"] = raw_base + item["media"]
