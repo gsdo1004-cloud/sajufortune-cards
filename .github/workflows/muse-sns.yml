@@ -107,9 +107,16 @@ jobs:
               else:
                   data["media_type"] = "TEXT"
               cid = call("POST", f"{base}/{uid}/threads", data)["id"]
-              if data["media_type"] != "TEXT":
-                  wait_container(base, cid, token, fields="status")
-              mid = call("POST", f"{base}/{uid}/threads_publish", {"creation_id": cid, "access_token": token})["id"]
+              wait_container(base, cid, token, fields="status")
+              mid = None
+              for attempt in range(6):
+                  try:
+                      mid = call("POST", f"{base}/{uid}/threads_publish", {"creation_id": cid, "access_token": token})["id"]
+                      break
+                  except RuntimeError as e:
+                      if "4279009" in str(e) and attempt < 5:
+                          time.sleep(15); continue
+                      raise
               q = urllib.parse.urlencode({"fields": "permalink", "access_token": token})
               return mid, call("GET", f"{base}/{mid}?{q}").get("permalink", "")
 
