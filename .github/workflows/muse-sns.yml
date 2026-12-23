@@ -6,6 +6,7 @@ on:
     - cron: "30 22 * * *"
     - cron: "40 7 * * *"
     - cron: "10 9 * * *"
+    - cron: "0 11 * * 4,0"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -45,7 +46,7 @@ jobs:
           now = datetime.now(KST)
           dry = os.environ.get("DRY_RUN", "true") == "true"
           schedule = os.environ.get("EVENT_SCHEDULE", "")
-          slot_platform = {"30 22 * * *": "instagram", "40 7 * * *": "threads", "10 9 * * *": "threads"}.get(schedule)
+          slot_platform = {"30 22 * * *": "instagram", "40 7 * * *": "threads", "10 9 * * *": "threads", "0 11 * * 4,0": "threads"}.get(schedule)
           root = Path("muse")
           queue_dir, posted_dir = root / "queue", root / "posted"
           posted_dir.mkdir(parents=True, exist_ok=True)
