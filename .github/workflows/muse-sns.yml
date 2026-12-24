@@ -5,6 +5,7 @@ on:
     # 07:30 KST (Instagram) and 16:40 KST (Threads)
     - cron: "30 22 * * *"
     - cron: "40 7 * * *"
+    - cron: "30 3 * * *"
     - cron: "10 9 * * *"
     - cron: "0 11 * * 4,0"
   workflow_dispatch:
