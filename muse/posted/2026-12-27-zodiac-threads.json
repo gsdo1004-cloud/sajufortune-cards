@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-27-zodiac-threads",
+  "platform": "threads",
+  "media_type": "post",
+  "posted_at": "2026-12-27T18:49:03.121001+09:00",
+  "status": "failed",
+  "permalink": "",
+  "error": "HTTP 400: {\"error\":{\"message\":\"Param text must be at most 500 characters long.\",\"code\":100,\"type\":\"THApiException\",\"fbtrace_id\":\"AWkiakyMApe4EVh2TLQuuaa\"}}"
+}
