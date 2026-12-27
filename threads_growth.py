@@ -711,7 +711,7 @@ def generate_reply(candidate: Candidate, cfg: dict[str, Any], state: dict[str, A
 - 상대가 이어서 말하기 쉬운 짧은 질문을 넣어도 좋다.
 - 링크/해시태그/@멘션/판매/상담 유도 금지.
 - 운세를 단정하거나 공포를 조장하지 않는다.
-- 댓글이 존댓말이면 존댓말, 짧은 반말이면 부드러운 반말로 맞춘다.
+- 항상 부드러운 존댓말로 답한다 (2026-12-28 choi 지시).
 - 답글 문장만 출력한다."""
     out = llm.ask(prompt, max_tokens=160, temperature=0.72, retry_gemini=False)
     if not out:
