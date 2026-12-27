@@ -130,7 +130,7 @@ def _tone_of(comment: str) -> str:
     if any(m in comment for m in POLITE_MARKS):
         return "상대가 존댓말을 썼다. **존댓말로 답해라.** 다만 딱딱한 문어체 말고 " \
                "부드러운 구어체('~네요', '~해요')로."
-    return "상대가 반말이거나 짧게 썼다. **반말로 답해라.** 친근하게 툭 던지듯."
+    return "상대가 반말이거나 짧게 썼어도 **존댓말로 답해라.** 부드러운 구어체로. (2026-12-28 choi 지시)"
 
 
 def draft(post_text: str, comment: str) -> str | None:
