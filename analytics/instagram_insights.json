@@ -1,16 +1,27 @@
 {
-  "collected_at": "2026-12-27T14:01:58+00:00",
+  "collected_at": "2026-12-28T16:53:41+00:00",
   "account_key": "gsdo10042026",
   "expected_username": "gsdo10042026",
   "count": 30,
   "media": [
+    {
+      "id": "17986064910139473",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-27T23:12:54+0000",
+      "permalink": "https://www.instagram.com/p/DheFI-WD7u5/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_head": "\"삼재엔 아무것도 하면 안 된다\"는 말, 오해예요. 돼지·토끼·양띠 2027 날삼재의 오해 3가지와 새해 전 정리 3단계를 저장해두고 하나씩 체크해 보세요. 어느 오해가 제일 익숙했나요? 댓글로 알려주세요. 내 20",
+      "metrics": {}
+    },
     {
       "id": "18124994695952259",
       "media_type": "IMAGE",
       "media_product_type": "FEED",
       "timestamp": "2026-12-27T08:28:44+0000",
       "permalink": "https://www.instagram.com/p/Dhcf8-FHEam/",
-      "like_count": 0,
+      "like_count": 2,
       "comments_count": 0,
       "caption_head": "왜 하필 180년일까요?  서울대 이충웅 교수가 1997년에 쓴 책의 제목은 『한반도에 기가 모이고 있다』였습니다.  889년, 1231년, 1592년, 1950년. 큰 위기를 겪은 뒤 우리를 다시 일으켜 세운 힘은",
       "metrics": {}
@@ -321,17 +332,6 @@
       "like_count": 5,
       "comments_count": 0,
       "caption_head": "오늘 내 띠의 흐름, 끝까지 확인해 보세요 🔮 2026년 11월 24일 화요일 오늘의 띠별 운세 🔮 영상은 12띠의 공통 흐름입니다. 내 생년월일 기준 오늘운세는 프로필 첫 링크에서 무료로 확인하세요.  #오늘의운세",
-      "metrics": {}
-    },
-    {
-      "id": "18116613083028096",
-      "media_type": "CAROUSEL_ALBUM",
-      "media_product_type": "FEED",
-      "timestamp": "2026-11-23T18:23:08+0000",
-      "permalink": "https://www.instagram.com/p/DgGA8SrCW7m/",
-      "like_count": 7,
-      "comments_count": 0,
-      "caption_head": "2026년 11월 23일 월요일 오늘의 띠별 운세 🔮 내 띠의 흐름을 먼저 보고, 내 생년월일 기준 오늘운세는 프로필 첫 링크에서 무료로 확인하세요.  #오늘의운세 #띠별운세 #사주 #운세 #12띠 #데일리운세",
       "metrics": {}
     }
   ]
