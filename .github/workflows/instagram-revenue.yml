@@ -120,6 +120,8 @@ jobs:
         run: python zodiac_instagram.py preflight
 
       - name: Validate Legacy Instagram authorization
+        # Legacy token session expired 2026-12-11; separate account, cannot reuse unified token. Non-fatal until token renewed. (2026-12-28)
+        continue-on-error: true
         if: (github.event_name == 'schedule' && steps.target.outputs.mode == 'reel') || (github.event_name == 'workflow_dispatch' && (github.event.inputs.account == 'legacy' || github.event.inputs.account == 'both'))
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_LEGACY_ACCESS_TOKEN }}
@@ -142,6 +144,8 @@ jobs:
         run: python zodiac_instagram.py status "${{ steps.target.outputs.date }}"
 
       - name: Show Legacy safe status
+        # Legacy token session expired 2026-12-11; separate account, cannot reuse unified token. Non-fatal until token renewed. (2026-12-28)
+        continue-on-error: true
         if: (github.event_name == 'schedule' && steps.target.outputs.mode == 'reel') || (github.event_name == 'workflow_dispatch' && (github.event.inputs.account == 'legacy' || github.event.inputs.account == 'both'))
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_LEGACY_ACCESS_TOKEN }}
@@ -164,6 +168,8 @@ jobs:
         run: python zodiac_instagram.py "${{ steps.target.outputs.mode }}" "${{ steps.target.outputs.date }}"
 
       - name: Publish scheduled Legacy Reel
+        # Legacy token session expired 2026-12-11; separate account, cannot reuse unified token. Non-fatal until token renewed. (2026-12-28)
+        continue-on-error: true
         if: always() && github.event_name == 'schedule' && steps.target.outputs.mode == 'reel'
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_LEGACY_ACCESS_TOKEN }}
