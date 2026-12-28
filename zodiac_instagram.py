@@ -314,9 +314,10 @@ def do_reel(date_iso: str) -> None:
         _write_marker(date_iso, "reel", pid, media_url=url)
         add_comment(pid, CTA_COMMENT)
         return
-    raise FileNotFoundError(
-        f"no usable Instagram reel source for {date_iso}: " + " | ".join(errors)
-    )
+    # Source not produced yet (late scheduled run): skip quietly instead of
+    # failing the workflow; the backup slot retries. (2026-12-28)
+    print(f"[SKIP] no usable Instagram reel source for {date_iso}: " + " | ".join(errors))
+    return
 
 
 def do_signal_reel(date_iso: str) -> None:
