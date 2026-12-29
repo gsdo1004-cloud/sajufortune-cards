@@ -1,9 +1,31 @@
 {
-  "collected_at": "2026-12-28T21:42:33+00:00",
+  "collected_at": "2026-12-29T15:10:31+00:00",
   "account_key": "gsdo10042026",
   "expected_username": "gsdo10042026",
   "count": 30,
   "media": [
+    {
+      "id": "17916783966668327",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-29T04:11:55+0000",
+      "permalink": "https://www.instagram.com/reel/DhhMEqbRTUY/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_head": "네 번의 위기 사이, 이상한 숫자가 숨어 있습니다. 889, 1231, 1592, 1950 — 나라가 무너질 뻔한 네 해의 간격은 342년, 361년, 358년이었습니다. 지금은 오르막일까요, 내리막일까요? 한 단어",
+      "metrics": {}
+    },
+    {
+      "id": "18101778311250006",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-28T23:12:22+0000",
+      "permalink": "https://www.instagram.com/p/Dhgp2U2id4s/",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_head": "양띠 1967·1979·1991년생, 2027년 돈이 쌓이는 해일까요? 날삼재가 끝나고 정미년 양의 해가 와요. 출생연도 점검표에서 내 해를 찾고, 연말 정리 3가지를 저장해두고 체크해 보세요. 재물·일·인연 중 가",
+      "metrics": {}
+    },
     {
       "id": "17986064910139473",
       "media_type": "CAROUSEL_ALBUM",
@@ -32,7 +54,7 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-26T23:12:57+0000",
       "permalink": "https://www.instagram.com/p/DhbgVSpD3kx/",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "caption_head": "돼지·토끼·양띠, 2027년은 삼재가 나가는 날삼재예요. 끝나기 전에 정리할 3가지(돈·관계·계획)를 저장해두고 새해 전에 다시 보세요. 내 띠가 해당하면 댓글에 태어난 해를 남겨주세요. 오늘 저녁 8시 스레드에서 ",
       "metrics": {}
@@ -310,28 +332,6 @@
       "like_count": 2,
       "comments_count": 0,
       "caption_head": "167년 난제 리만 가설. 깃허브에 올라온 약 300페이지 재구성 원고를 제미나이 네온이 요약본으로 읽고 대본을 쓰며 꺼낸 핵심 단어, '중명'. 혼돈처럼 보이는 소수에도 보이지 않는 기준선이 있듯, 우리 삶에도 중",
-      "metrics": {}
-    },
-    {
-      "id": "17879803815582028",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "timestamp": "2026-11-25T11:00:05+0000",
-      "permalink": "https://www.instagram.com/reel/DgKX2QevuD5/",
-      "like_count": 1,
-      "comments_count": 0,
-      "caption_head": "전 세계 시가총액 1위 엔비디아의 젠슨 황이 CEO 자리에서 물러났다가 11일 만에 복귀했습니다. 자평진전·궁통보감·억부·적천수 4대 고전을 교차 분석해 2026년 복귀의 구조와, 2027년 대운과 세운이 똑같은 정",
-      "metrics": {}
-    },
-    {
-      "id": "17921968221536788",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "timestamp": "2026-11-23T22:41:29+0000",
-      "permalink": "https://www.instagram.com/reel/DgGeb4MDR3l/",
-      "like_count": 5,
-      "comments_count": 0,
-      "caption_head": "오늘 내 띠의 흐름, 끝까지 확인해 보세요 🔮 2026년 11월 24일 화요일 오늘의 띠별 운세 🔮 영상은 12띠의 공통 흐름입니다. 내 생년월일 기준 오늘운세는 프로필 첫 링크에서 무료로 확인하세요.  #오늘의운세",
       "metrics": {}
     }
   ]
