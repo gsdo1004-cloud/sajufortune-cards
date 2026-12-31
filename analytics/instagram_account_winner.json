@@ -1,0 +1,59 @@
+{
+  "updated_at": "2026-12-31T19:06:13+00:00",
+  "strategy": "crossed_account_slot_caption_v1",
+  "winner": null,
+  "decision_window": "24h",
+  "status": "collecting",
+  "windows": {
+    "24h": {
+      "status": "collecting",
+      "winner": null,
+      "min_samples": 20,
+      "accounts": {
+        "gsdo10042026": {
+          "samples": 0,
+          "median_views": 0.0,
+          "median_reach": 0.0,
+          "median_shares": 0.0,
+          "median_saved": 0.0,
+          "median_total_interactions": 0.0,
+          "score": 0.0
+        },
+        "sajufortune.kr": {
+          "samples": 5,
+          "median_views": 129.0,
+          "median_reach": 115.0,
+          "median_shares": 0.0,
+          "median_saved": 0.0,
+          "median_total_interactions": 4.0,
+          "score": 206.5
+        }
+      }
+    },
+    "72h": {
+      "status": "collecting",
+      "winner": null,
+      "min_samples": 20,
+      "accounts": {
+        "gsdo10042026": {
+          "samples": 0,
+          "median_views": 0.0,
+          "median_reach": 0.0,
+          "median_shares": 0.0,
+          "median_saved": 0.0,
+          "median_total_interactions": 0.0,
+          "score": 0.0
+        },
+        "sajufortune.kr": {
+          "samples": 5,
+          "median_views": 131.0,
+          "median_reach": 120.0,
+          "median_shares": 0.0,
+          "median_saved": 0.0,
+          "median_total_interactions": 4.0,
+          "score": 211.0
+        }
+      }
+    }
+  }
+}
