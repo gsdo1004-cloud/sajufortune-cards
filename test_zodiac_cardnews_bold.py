@@ -61,6 +61,11 @@ class Renderer(unittest.TestCase):
         for n in range(60):                                             # 60일진 + 표지 배색 3종
             b.cover(dt.date(2027, 12, 20) + dt.timedelta(n))
 
+    def test_two_line_text_stays_between_sign_and_stars(self):
+        rows = zodiac_topview.build_rows(DAY)
+        long = '오늘 기운과 같은 지지라 힘이 몰리니 약속과 일정을 다시 살필 날'
+        b.group_card(dt.date(2027, 1, 1), 0, b.GROUPS[0], {**rows, '소띠': {**rows['소띠'], 'line': long}})
+
     def test_overflow_and_missing_glyph_are_refused(self):
         rows = zodiac_topview.build_rows(DAY)
         for bad in ('가나다라 ' * 30, '가' * 40, '오늘은 좋은 날 \U0001F40E', ''):
@@ -107,9 +112,26 @@ class Switch(unittest.TestCase):
 
         def half(day, out):
             (out / 'card_01.jpg').write_bytes(b'x')
+            (out / 'leftover').mkdir()
             raise b.LayoutError('too long')
         with patch.object(b, 'build', side_effect=half):
             self.assertEqual(self.mode(), ('static_jpeg', 1))
+
+    def test_switching_off_before_publish_rebuilds_classic(self):
+        self.switch('{"design":"bold"}')
+        self.assertEqual(self.mode(), ('bold_jpeg', 0))
+        self.switch('{"design":"classic"}')
+        self.assertEqual(self.mode(), ('static_jpeg', 1))
+        self.assertEqual(self.mode(), ('static_jpeg', 0))               # 다시 돌려도 그대로
+        self.assertEqual([p.name for p in (self.root / 'threads_cards').iterdir()], [DAY])
+
+    def test_published_new_cards_are_never_replaced(self):
+        self.switch('{"design":"bold"}')
+        self.mode()
+        (self.root / 'cards' / DAY).mkdir(parents=True)
+        (self.root / 'cards' / DAY / 'threads_pub_carousel.json').write_text('{}')
+        self.switch('{"design":"classic"}')
+        self.assertEqual(self.mode(), ('bold_jpeg', 0))
 
     def test_missing_font_falls_back_to_classic(self):
         self.switch('{"design":"bold"}')

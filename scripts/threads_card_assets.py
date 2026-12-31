@@ -61,8 +61,9 @@ def verify(day,root=ROOT):
         p=folder/name;safe_image(p,'PNG' if mode=='reviewed_png' else 'JPEG',image_size(mode));need(file_hash(p)==m['sha256'][name],'asset hash mismatch: '+name)
     print('[PASS]',day,mode,len(names),'isolated Threads cards verified');return [folder/n for n in names]
 def build_bold(day,work):
-    """새 디자인 6장. 하나라도 이상하면 흔적을 지우고 False → 예전 디자인으로 만든다."""
+    """새 디자인 6장. 하나라도 이상하면 False → 따로 마련한 빈 폴더에 예전 디자인으로 만든다."""
     try:
+        work.mkdir()
         from zodiac_cardnews_bold import build
         build(day,work);names=expected_names('bold_jpeg')
         need(set(p.name for p in work.iterdir())==set(names),'incomplete renderer output')
@@ -71,21 +72,24 @@ def build_bold(day,work):
         return True
     except Exception as e:
         print(f'::warning::bold card design failed; classic used: {type(e).__name__}: {e}')
-        for p in list(work.iterdir()):p.unlink()
         return False
 def prepare(day,root=ROOT):
     day_check(day);hold_new_gate(root);target=root/'threads_cards'/day
-    if target.exists():return verify(day,root)
-    canonical=root/'cards'/day
-    need(not (canonical/'threads_pub_carousel.json').exists(),'already published; no new assets')
+    canonical=root/'cards'/day;published=(canonical/'threads_pub_carousel.json').exists()
+    if target.exists():
+        paths=verify(day,root)
+        # 새 디자인으로 만들어 두었지만 게시 전에 스위치를 껐다면 예전 디자인으로 다시 만든다.
+        if published or json.loads((target/'manifest.json').read_text(encoding='utf-8'))['mode']!='bold_jpeg' or design(root)=='bold':return paths
+        print('[SWITCH OFF]',day,'unpublished bold cards are rebuilt as classic')
+    need(not published,'already published; no new assets')
     entry=review(day,root);target.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='.threads-stage-',dir=target.parent) as td:
         work=Path(td)/day;work.mkdir()
         if entry is not None:
             for p in validate_review(day,root,entry):shutil.copyfile(p,work/p.name)
             mode='reviewed_png';source='legacy_canonical_png'
-        elif design(root)=='bold' and build_bold(day,work):
-            mode='bold_jpeg';source=SOURCES[mode]
+        elif design(root)=='bold' and build_bold(day,Path(td)/'bold'):
+            work=Path(td)/'bold';mode='bold_jpeg';source=SOURCES[mode]
         else:
             # Explicitly independent old photo bank; unknown/mixed canonical assets are never copied or overwritten.
             from zodiac_cardnews_tpl import build
@@ -95,7 +99,9 @@ def prepare(day,root=ROOT):
         names=expected_names(mode);need(set(p.name for p in work.iterdir())==set(names),'incomplete renderer output')
         for name in names:safe_image(work/name,'PNG' if mode=='reviewed_png' else 'JPEG',image_size(mode))
         m={'schema':SCHEMA,'date':day,'mode':mode,'source':source,'generative_calls':0,'sha256':{n:file_hash(work/n) for n in names}}
-        (work/'manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');work.rename(target)
+        (work/'manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        if target.exists():target.rename(Path(td)/'switched_off')
+        work.rename(target)
     return verify(day,root)
 def public_urls(day,commit,root=ROOT):
     need(bool(re.fullmatch('[0-9a-f]{40}',commit)),'immutable asset commit required')

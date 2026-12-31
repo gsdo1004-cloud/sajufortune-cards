@@ -171,7 +171,10 @@ def star_row(dr, x, base, label, count, size, fill, *, gap=8) -> float:
     for i in range(5):
         draw_star(dr, x, base - size * .36, r, fill, i < count)
         x += r * 2 + gap
-    return x - r - gap
+    end = x - r - gap
+    if end > W - MARGIN + 12:
+        raise LayoutError(f"stars leave the card: {label}")
+    return end
 
 
 def cover(day: dt.date) -> Image.Image:
@@ -213,7 +216,8 @@ def group_card(day: dt.date, index: int, signs, rows) -> Image.Image:
         step = round(f.size * 1.28)
         y = top + (212 if len(lines) == 1 else 190)
         for line in lines:
-            put(dr, (MARGIN, y), line, SANS, f.size, body, box=box)
+            put(dr, (MARGIN, y), line, SANS, f.size, body,       # 띠 이름과 별점 사이
+                box=(MARGIN - 12, top + 130, W - MARGIN + 12, top + 274))
             y += step
         for n, key in enumerate(STAR_KEYS):
             star_row(dr, MARGIN + (n % 2) * 400, top + 304 + (n // 2) * 54, key,
