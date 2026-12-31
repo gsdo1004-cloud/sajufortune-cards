@@ -17,6 +17,7 @@ on:
       - 'config/threads_card_design.json'
       - 'zodiac_cardnews_bold.py'
       - 'assets/fonts/**'
+      - 'assets/bg_sets/animals/**'
       - 'test_threads_card_assets.py'
       - 'test_zodiac_cardnews_bold.py'
       - 'zodiac_instagram.py'
@@ -35,6 +36,7 @@ on:
       - 'config/threads_card_design.json'
       - 'zodiac_cardnews_bold.py'
       - 'assets/fonts/**'
+      - 'assets/bg_sets/animals/**'
       - 'test_threads_card_assets.py'
       - 'test_zodiac_cardnews_bold.py'
       - 'zodiac_instagram.py'
@@ -60,6 +62,7 @@ jobs:
             /scripts/
             /config/
             /assets/fonts/
+            /assets/bg_sets/animals/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'

@@ -54,7 +54,7 @@ class Renderer(unittest.TestCase):
         for n in range(366):
             lines |= {r['line'] for r in zodiac_topview.build_rows((start + dt.timedelta(n)).isoformat()).values()}
         for line in lines:
-            b.fit(line, b.SANS, range(54, 39, -2), b.INNER, 2)
+            b.fit(line, b.SANS, range(54, 43, -2), b.TEXT_W, 1)         # 본문은 한 줄로 크게
             b.fit(line, b.SANS, range(36, 29, -1), 260, 2)
 
     def test_longest_dates_and_all_covers_fit(self):
@@ -73,6 +73,39 @@ class Renderer(unittest.TestCase):
                 b.images(DAY, {**rows, '쥐띠': {**rows['쥐띠'], 'line': bad}})
         with self.assertRaises(b.LayoutError):
             b.images(DAY, {**rows, '쥐띠': {**rows['쥐띠'], 'stars': {**rows['쥐띠']['stars'], '금전': 6}}})
+
+
+    def test_animals_are_whole_cutouts_beside_the_text(self):
+        """12띠 모두 배경 없는 그림이고, 가장자리가 잘리지 않았고, 글 칸을 침범하지 않는다."""
+        self.assertEqual(set(b.ANIMALS), set(b.zpe.ZODIAC12))
+        stand, spots = b.stand, []
+
+        def spy(im, sign, *args, **kw):
+            spots.append((sign, stand(im, sign, *args, **kw)))
+            return spots[-1][1]
+        for sign in b.zpe.ZODIAC12:
+            alpha = b.animal(sign).getchannel('A')
+            w, h = alpha.size
+            for edge in ((0, 0, w, 1), (0, h - 1, w, h), (0, 0, 1, h), (w - 1, 0, w, h)):
+                solid = alpha.crop(edge).histogram()[128:]
+                self.assertLess(sum(solid), max(w, h) * .5, sign)      # 네모난 배경이 남으면 걸린다
+        with patch.object(b, 'stand', spy):
+            b.images(DAY)
+        self.assertEqual([s for s, _ in spots], list(b.zpe.ZODIAC12) * 2)
+        for sign, (left, *_) in spots[12:]:
+            self.assertGreaterEqual(left, b.MARGIN + b.TEXT_W, sign)
+
+    def test_missing_or_uncut_animal_is_refused(self):
+        self.addCleanup(b.animal.cache_clear)
+        with tempfile.TemporaryDirectory() as t:
+            with patch.object(b, 'ANIMAL_DIR', Path(t)):
+                b.animal.cache_clear()
+                with self.assertRaises(b.LayoutError):
+                    b.images(DAY)
+                for sign in b.ANIMALS:
+                    Image.new('RGB', (300, 400), 'white').save(Path(t) / f'{b.ANIMALS[sign][0]}.webp')
+                with self.assertRaises(b.LayoutError):
+                    b.images(DAY)
 
 
 class Switch(unittest.TestCase):
@@ -139,6 +172,13 @@ class Switch(unittest.TestCase):
         b._has_glyph.cache_clear()
         self.addCleanup(b.font.cache_clear)
         with patch.object(b, 'FONT_DIR', self.root):
+            self.assertEqual(self.mode(), ('static_jpeg', 1))
+
+    def test_missing_animal_falls_back_to_classic(self):
+        self.switch('{"design":"bold"}')
+        b.animal.cache_clear()
+        self.addCleanup(b.animal.cache_clear)
+        with patch.object(b, 'ANIMAL_DIR', self.root):
             self.assertEqual(self.mode(), ('static_jpeg', 1))
 
     def test_tampered_new_card_is_held(self):
