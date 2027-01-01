@@ -1,0 +1,15 @@
+{
+  "schema": "threads-static-carousel-v1",
+  "date": "2027-01-02",
+  "mode": "bold_jpeg",
+  "source": "zodiac_cardnews_bold",
+  "generative_calls": 0,
+  "sha256": {
+    "card_01.jpg": "34ca5cbcba09a73d425c0824f34967ecce4e5279a7e620250582936788cf4729",
+    "card_02.jpg": "8bdf2513ef278255e5dc19c0f2445f86c651d6923390cce3f18d3152fce3426f",
+    "card_03.jpg": "33cbc50c96cc6a50cecd8e5161774fea71a6162ca0fc82cd58ccd364b5550e59",
+    "card_04.jpg": "f8f02f3c446d2258128048cb321f1979401458293e08e8308da0e419a52a524c",
+    "card_05.jpg": "9b3297c5257ebef658897f183d9fc15d99e1f477406b105d1105a70d995d66ac",
+    "card_06.jpg": "478312896cf7e8fee5c23ed674f8ea631d07a81989769b913ee9dc856f395880"
+  }
+}
