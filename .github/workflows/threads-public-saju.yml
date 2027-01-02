@@ -1,11 +1,7 @@
-name: Threads 공개 사주풀이 유도글 (주 3회 + 즉시지시)
+name: Threads 공개 사주풀이 유도글 (자동 모집 중지 · 수동 전용)
 
 on:
-  schedule:
-    # KST: 화 09:00 / 목 20:00 / 일 20:00 — 유도글만 발행
-    - cron: '0 0 * * 2'
-    - cron: '0 11 * * 4'
-    - cron: '0 11 * * 0'
+  # 2027-01-02: no automatic intake; the Thursday review is draft-only.
   workflow_dispatch:
     inputs:
       template_id:
@@ -36,6 +32,7 @@ concurrency:
 
 jobs:
   publish:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.scheduled_backup == false }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
