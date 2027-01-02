@@ -122,6 +122,22 @@ jobs:
               q = urllib.parse.urlencode({"fields": "permalink", "access_token": token})
               return mid, call("GET", f"{base}/{mid}?{q}").get("permalink", "")
 
+          # 2027-01-02: pause legacy free-reading calls for entries, not other social jobs.
+          def is_free_saju_intake(item):
+              if item.get("platform") != "threads":
+                  return False
+              key = str(item.get("id") or "").lower().replace("_", "-")
+              if key.endswith("-free-threads") or "free-saju" in key:
+                  return True
+              copy = "".join(str(item.get("text") or "").split())
+              offer = any(s in copy for s in ("무료사주", "무료풀이", "공개사주", "사주무료", "무료인연풀이"))
+              intake = any(s in copy for s in ("참여", "모집", "접수", "선착순", "신청", "댓글로받", "열어요", "열립니다", "풀이이벤트"))
+              birth = any(s in copy for s in ("생년월일", "생일시", "출생연도", "태어난해", "태어난시간"))
+              request = any(s in copy for s in ("남겨", "적어", "보내", "알려", "공개가능한사람만댓글로"))
+              if any(s in copy for s in ("적지말", "남기지말", "쓰지말", "공개하지마", "적지마", "남기지마")):
+                  birth = False
+              return (offer and (intake or request)) or (birth and request and ("사주" in copy or "풀이" in copy or "질문" in copy))
+
           today_posted = []
           for f in posted_dir.glob("*.json"):
               try:
@@ -145,6 +161,9 @@ jobs:
               if when.tzinfo is None:
                   when = when.replace(tzinfo=KST)
               if when > now or when.date() != now.date():
+                  continue
+              if is_free_saju_intake(item):
+                  print("[HOLD] free-saju intake paused; no publish", item.get("id"))
                   continue
               if len(today_posted) >= 3:
                   print("daily muse limit 3 reached, stop"); break
