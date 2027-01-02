@@ -1,6 +1,6 @@
 {
   "account_key": "gsdo10042026",
-  "updated_at": "2027-01-01T19:05:40+00:00",
+  "updated_at": "2027-01-02T13:47:44+00:00",
   "media": {
     "18005869466791992": {
       "timestamp": "2026-10-16T11:32:55+0000",
@@ -10889,12 +10889,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 5,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 5,
@@ -10980,6 +10974,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 5,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 5,
           "comments_count": 0
@@ -10992,12 +10992,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -11083,6 +11077,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -11095,12 +11095,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 2,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 2,
@@ -11186,6 +11180,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
@@ -11198,12 +11198,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 0,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 0,
@@ -11289,6 +11283,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 0,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 0,
           "comments_count": 0
@@ -11301,12 +11301,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -11392,6 +11386,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -11404,12 +11404,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 0,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 0,
@@ -11495,6 +11489,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 0,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 0,
           "comments_count": 0
@@ -11507,12 +11507,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 25,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 25,
@@ -11598,6 +11592,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 25,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 25,
           "comments_count": 0
@@ -11713,12 +11713,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -11804,6 +11798,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -11816,12 +11816,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -11907,6 +11901,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -11919,12 +11919,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -12010,6 +12004,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -12022,12 +12022,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -12113,6 +12107,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -12125,12 +12125,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -12216,6 +12210,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -12228,12 +12228,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -12319,6 +12313,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -12331,12 +12331,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -12422,6 +12416,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -12434,12 +12434,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 1,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 1,
@@ -12525,6 +12519,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -12537,12 +12537,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 0,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 0,
@@ -12628,6 +12622,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 0,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 0,
           "comments_count": 0
@@ -12640,12 +12640,6 @@
       "media_product_type": "REELS",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 8,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 8,
@@ -12731,6 +12725,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 8,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 8,
           "comments_count": 0
@@ -12743,12 +12743,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 3,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 3,
@@ -12834,6 +12828,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 4,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 4,
           "comments_count": 0
@@ -12846,12 +12846,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 0,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 0,
@@ -12937,6 +12931,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
@@ -12949,12 +12949,6 @@
       "media_product_type": "FEED",
       "samples": [
         {
-          "collected_at": "2026-12-27T13:31:58+00:00",
-          "metrics": {},
-          "like_count": 0,
-          "comments_count": 0
-        },
-        {
           "collected_at": "2026-12-27T14:01:58+00:00",
           "metrics": {},
           "like_count": 0,
@@ -13040,6 +13034,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
@@ -13134,6 +13134,12 @@
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
         }
       ]
     },
@@ -13198,6 +13204,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
@@ -13268,6 +13280,12 @@
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
         }
       ]
     },
@@ -13308,6 +13326,12 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 2,
           "comments_count": 0
@@ -13354,6 +13378,12 @@
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
         }
       ]
     },
@@ -13397,6 +13427,12 @@
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
         }
       ]
     },
@@ -13428,6 +13464,12 @@
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
         }
       ]
     },
@@ -13456,6 +13498,38 @@
         },
         {
           "collected_at": "2027-01-01T19:05:40+00:00",
+          "metrics": {},
+          "like_count": 1,
+          "comments_count": 0
+        },
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
+          "metrics": {},
+          "like_count": 2,
+          "comments_count": 0
+        }
+      ]
+    },
+    "18083389265440842": {
+      "timestamp": "2027-01-02T04:13:07+0000",
+      "permalink": "https://www.instagram.com/reel/DhrfYHHqttd/",
+      "media_product_type": "REELS",
+      "samples": [
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
+          "metrics": {},
+          "like_count": 0,
+          "comments_count": 0
+        }
+      ]
+    },
+    "17879420535639518": {
+      "timestamp": "2027-01-01T23:11:39+0000",
+      "permalink": "https://www.instagram.com/p/Dhq89GZl8EM/",
+      "media_product_type": "FEED",
+      "samples": [
+        {
+          "collected_at": "2027-01-02T13:47:44+00:00",
           "metrics": {},
           "like_count": 1,
           "comments_count": 0
